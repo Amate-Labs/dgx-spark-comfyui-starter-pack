@@ -61,6 +61,8 @@ Launch ComfyUI in an attached terminal with the configured `VENV` and `COMFY` pa
 python3 skills/comfyui-dgx-spark/scripts/spark_comfy.py launch
 ```
 
+The skill launcher passes the configured `VENV` from `config/defaults.toml` or the `VENV` override. Direct calls to `run_dgx_spark.sh` use `VENV`, then the active `VIRTUAL_ENV`, then `$COMFY/.venv`.
+
 After confirming startup, stop the process with Ctrl-C in that terminal and confirm it exits. Do not kill processes by name. Leave ComfyUI running only when the user asks.
 
 These reports can be harmless when ComfyUI reaches its URL and stays running:
